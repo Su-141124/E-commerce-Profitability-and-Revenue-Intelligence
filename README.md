@@ -7,7 +7,8 @@
 **In short:** Using the public Sample Superstore dataset (9,993 order lines, 2014 to 2017), I found that profit grew 89% but margin slipped in 2017. Discounts above 20% are the main cause. I recommend capping discounts at 20% and testing the cap in one region first.
 
 **Tools:** SQL (SQLite), Python (pandas), Power BI
-The problem
+
+**The problem:**
 I set this up as a business question. Imagine the VP of Merchandising at a retailer says sales keep growing but profit does not. I wanted to check if that is true, and if it is, find where the money is going.
 
 What I found
