@@ -1,4 +1,4 @@
-Retail Profitability and Discount Analysis
+#Retail Profitability and Discount Analysis
 Which products lose money after discounts, and what should Merchandising change?
 ![Dashboard](dashboard/screenshots/page1.png)
 I used the public Sample Superstore dataset (9,993 order lines, 2014 to 2017) to find out why profit is not keeping up with sales. Profit grew 89% but margin slipped in 2017, and discounts above 20% are the main cause. I recommend capping discounts at 20% and trying the cap in one region first.
